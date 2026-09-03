@@ -1,33 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Meu site</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: white;
+        }
+
+        .inicio {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .vermelho {
+            color: #e00000;
+        }
+
+        p {
+            max-width: 700px;
+            font-size: 19px;
+            line-height: 1.6;
+        }
+
+        .botoes {
+            margin-top: 25px;
+        }
+
+        button {
+            background-color: #e00000;
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            margin: 8px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a00000;
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>Sobre mim</h1>
+    <div class="inicio">
 
-    <p>
-        Olá! Meu nome é Marcello e este é o meu primeiro site.
-        Eu gosto bastante de esportes, principalmente futebol, que é uma
-        das minhas maiores paixões. Atualmente, faço parte da base do
-        Hope Internacional, onde treino e busco melhorar cada vez mais
-        minhas habilidades como jogador. Além do futebol, também gosto
-        de praticar academia, pois gosto de cuidar do meu corpo e
-        melhorar meu desempenho nos esportes. Nos meus momentos livres,
-        também gosto de jogar videogames e me divertir com diferentes
-        tipos de jogos. Estou sempre procurando aprender coisas novas,
-        melhorar minhas habilidades e aproveitar aquilo que gosto.
-    </p>
+        <h1>
+            Bem-vindo ao <span class="vermelho">meu site!</span>
+        </h1>
 
-    <a href="https://www.instagram.com/hopeinternacional/" target="_blank">
-        <button>Instagram do Hope Internacional</button>
-    </a>
+        <p>
+            Olá! Meu nome é Marcello e este é o meu primeiro site.
+            Eu gosto bastante de esportes, principalmente futebol, que é
+            uma das minhas maiores paixões. Atualmente, faço parte da base
+            do Hope Internacional, onde treino e busco melhorar cada vez
+            mais minhas habilidades como jogador.
+        </p>
 
-    <a href="https://www.instagram.com/marcello.augusto.dsc/" target="_blank">
-        <button>Meu Instagram</button>
-    </a>
+        <p>
+            Além do futebol, também gosto de praticar academia, pois gosto
+            de cuidar do meu corpo e melhorar meu desempenho nos esportes.
+            Nos meus momentos livres, também gosto de jogar videogames e
+            me divertir com diferentes tipos de jogos.
+        </p>
+
+        <p>
+            Estou sempre procurando aprender coisas novas, melhorar minhas
+            habilidades e evoluir tanto dentro quanto fora do esporte.
+        </p>
+
+        <div class="botoes">
+
+            <a href="https://www.instagram.com/hopeinternacional/" target="_blank">
+                <button>Instagram do Hope Internacional</button>
+            </a>
+
+            <a href="https://www.instagram.com/marcello.augusto.dsc/" target="_blank">
+                <button>Meu Instagram</button>
+            </a>
+
+        </div>
+
+    </div>
 
 </body>
+
 </html>
