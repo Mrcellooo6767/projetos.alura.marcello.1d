@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoAção | Resíduos e Sustentabilidade</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f8f3;
+  color: #203c2d;
+}
+
+header {
+  background: #153d2b;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #8bd49b;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #8bd49b;
+}
+
+.hero {
+  min-height: 550px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(110deg, #153d2b, #28734b);
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero small {
+  color: #a9e5b5;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 68px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #9de5a9;
+}
+
+.hero p {
+  color: #d8e9dc;
+  line-height: 1.8;
+  max-width: 540px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 25px;
+  border-radius: 8px;
+  background: #a8e6ad;
+  color: #153d2b;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title small {
+  color: #43865a;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-title h2 {
+  font-size: 35px;
+  margin: 10px 0;
+}
+
+.section-title p {
+  color: #697a6e;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.9;
+  color: #607165;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 27px 20px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #153d2b0d;
+  transition: .3s;
+  border-bottom: 4px solid #83c994;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card .icon {
+  font-size: 40px;
+}
+
+.card h3 {
+  margin: 13px 0;
+  color: #205c38;
+}
+
+.card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #68766c;
+}
+
+.impact {
+  background: #153d2b;
+  color: white;
+}
+
+.impact .section-title p {
+  color: #c6d9cb;
+}
+
+.impact .section-title small {
+  color: #9de5a9;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.impact-item {
+  padding: 22px;
+  background: #ffffff12;
+  border-radius: 12px;
+  border: 1px solid #ffffff20;
+}
+
+.impact-item h3 {
+  margin-bottom: 8px;
+  color: #a9e5b5;
+}
+
+.impact-item p {
+  color: #d2e0d5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.rs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.r-card {
+  padding: 23px 14px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px #153d2b0d;
+}
+
+.r-card strong {
+  display: block;
+  color: #398451;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.r-card p {
+  font-size: 12px;
+  color: #66766b;
+  line-height: 1.7;
+}
+
+.tips {
+  background: #e9f2e7;
+}
+
+.tip-list {
+  max-width: 750px;
+  margin: auto;
+}
+
+.tip {
+  background: white;
+  margin-bottom: 12px;
+  padding: 17px 20px;
+  border-radius: 9px;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+}
+
+.tip span {
+  color: #438b55;
+  font-size: 22px;
+}
+
+.tip p {
+  font-size: 14px;
+}
+
+.quiz-box {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px #153d2b12;
+}
+
+.quiz-box h3 {
+  margin-bottom: 20px;
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #dce8dc;
+  background: #f7faf6;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.quiz-option:hover {
+  background: #e7f4e7;
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+#feedback {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#next {
+  border: none;
+  padding: 12px 22px;
+  margin-top: 18px;
+  background: #205c38;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+footer {
+  background: #102f21;
+  color: white;
+  padding: 35px 8%;
+  text-align: center;
+}
+
+footer p {
+  color: #b8d0bd;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+@media(max-width: 850px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 75px 7%;
+    min-height: 470px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+
+  .cards,
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-box {
+    padding: 22px 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Eco<span>Ação.</span></div>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#residuos">Resíduos</a>
+    <a href="#impactos">Impactos</a>
+    <a href="#rs">Os 5 Rs</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <small>CONSCIENTIZAÇÃO AMBIENTAL</small>
+    <h1>O futuro não é <span>descartável.</span></h1>
+    <p>
+      Pequenas atitudes podem transformar o mundo.
+      Aprenda sobre os resíduos, seus impactos e como
+      contribuir para um planeta mais sustentável.
+    </p>
+    <a href="#residuos" class="btn">Explorar conteúdo ↓</a>
+  </div>
+</section>
+
+<section id="residuos">
+  <div class="section-title">
+    <small>01 — CONHECIMENTO</small>
+    <h2>O que são resíduos?</h2>
+    <p>Entender o problema é o primeiro passo para encontrar soluções.</p>
+  </div>
+
+  <div class="about">
+    <p>
+      Resíduos são materiais, objetos ou substâncias que sobram
+      das atividades humanas e são descartados ou encaminhados
+      para reaproveitamento. Eles podem ser reciclados,
+      reutilizados, tratados ou destinados corretamente.
+    </p>
+    <br>
+    <p>
+      Exemplos comuns são embalagens, restos de alimentos,
+      papel, vidro, plástico, metais e aparelhos eletrônicos.
+    </p>
+  </div>
+</section>
+
+<section style="background:#eaf2e8">
+  <div class="section-title">
+    <small>02 — CLASSIFICAÇÃO</small>
+    <h2>Tipos de resíduos</h2>
+    <p>Cada material exige cuidados e formas de destinação diferentes.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <div class="icon">🍃</div>
+      <h3>Orgânicos</h3>
+      <p>Restos de alimentos, cascas de frutas e folhas. Podem virar adubo por meio da compostagem.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">♻️</div>
+      <h3>Recicláveis</h3>
+      <p>Papel, plástico, vidro e metal. Podem ser transformados em novos produtos.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🔋</div>
+      <h3>Eletrônicos</h3>
+      <p>Pilhas, baterias e celulares. Precisam de pontos de coleta específicos.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🗑️</div>
+      <h3>Rejeitos</h3>
+      <p>Materiais que não podem ser aproveitados ou reciclados nas condições disponíveis.</p>
+    </article>
+  </div>
+</section>
+
+<section class="impact" id="impactos">
+  <div class="section-title">
+    <small>03 — MEIO AMBIENTE</small>
+    <h2>Impactos do descarte incorreto</h2>
+    <p>O descarte inadequado pode prejudicar a natureza e a qualidade de vida.</p>
+  </div>
+
+  <div class="impact-grid">
+    <article class="impact-item">
+      <h3>🌊 Poluição da água</h3>
+      <p>Resíduos em rios e oceanos prejudicam os animais e os ecossistemas aquáticos.</p>
+    </article>
+
+    <article class="impact-item">
+      <h3>🌱 Contaminação do solo</h3>
+      <p>Algumas substâncias podem contaminar o solo e atingir a água.</p>
+    </article>
+
+    <article class="impact-item">
+      <h3>🐢 Danos aos animais</h3>
+      <p>Animais podem ingerir resíduos ou ficar presos em materiais descartados.</p>
+    </article>
+
+    <article class="impact-item">
+      <h3>🏙️ Problemas urbanos</h3>
+      <p>O lixo nas ruas pode entupir bueiros, favorecer alagamentos e atrair vetores.</p>
+    </article>
+  </div>
+</section>
+
+<section id="rs">
+  <div class="section-title">
+    <small>04 — SUSTENTABILIDADE</small>
+    <h2>Os 5 Rs da sustentabilidade</h2>
+    <p>Atitudes que ajudam a diminuir a produção de resíduos.</p>
+  </div>
+
+  <div class="rs">
+    <article class="r-card">
+      <strong>01</strong>
+      <h3>Repensar</h3>
+      <p>Refletir sobre nossos hábitos de consumo.</p>
+    </article>
+
+    <article class="r-card">
+      <strong>02</strong>
+      <h3>Recusar</h3>
+      <p>Evitar produtos desnecessários e descartáveis.</p>
+    </article>
+
+    <article class="r-card">
+      <strong>03</strong>
+      <h3>Reduzir</h3>
+      <p>Consumir menos e evitar desperdícios.</p>
+    </article>
+
+    <article class="r-card">
+      <strong>04</strong>
+      <h3>Reutilizar</h3>
+      <p>Dar novas utilidades aos objetos.</p>
+    </article>
+
+    <article class="r-card">
+      <strong>05</strong>
+      <h3>Reciclar</h3>
+      <p>Transformar materiais usados em novos produtos.</p>
+    </article>
+  </div>
+</section>
+
+<section class="tips" id="atitudes">
+  <div class="section-title">
+    <small>05 — FAÇA SUA PARTE</small>
+    <h2>Como podemos ajudar?</h2>
+    <p>Comece com atitudes simples no seu cotidiano.</p>
+  </div>
+
+  <div class="tip-list">
+    <div class="tip"><span>✓</span><p>Utilize garrafas e sacolas reutilizáveis.</p></div>
+    <div class="tip"><span>✓</span><p>Separe os materiais recicláveis.</p></div>
+    <div class="tip"><span>✓</span><p>Evite o desperdício de alimentos.</p></div>
+    <div class="tip"><span>✓</span><p>Doe roupas e objetos em bom estado.</p></div>
+    <div class="tip"><span>✓</span><p>Descarte pilhas e eletrônicos em locais apropriados.</p></div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="section-title">
+    <small>06 — TESTE SEU CONHECIMENTO</small>
+    <h2>Quiz ambiental 🌎</h2>
+    <p>Responda às perguntas e descubra quanto você aprendeu!</p>
+  </div>
+
+  <div class="quiz-box">
+    <h3 id="question">Qual destes materiais pode ser reciclado?</h3>
+    <div id="answers"></div>
+    <p id="feedback"></p>
+    <button id="next" onclick="nextQuestion()" disabled>Próxima pergunta →</button>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="section-title">
+    <small>UMA MENSAGEM PARA VOCÊ</small>
+    <h2>O futuro começa com nossas atitudes!</h2>
+    <p>
+      Reduza, reutilize e recicle. Pequenas ações podem
+      gerar grandes transformações.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">Eco<span>Ação.</span></div>
+  <p>Conscientização, educação e sustentabilidade.</p>
+  <p>Projeto educativo sobre resíduos.</p>
+</footer>
+
+<script>
+const questions = [
+  {
+    q: "Qual destes materiais pode ser reciclado?",
+    a: ["Lata de alumínio", "Papel higiênico usado", "Restos de comida"],
+    correct: 0,
+    explanation: "Latas de alumínio podem ser recicladas."
+  },
+  {
+    q: "O que significa reutilizar?",
+    a: ["Jogar fora", "Dar nova utilidade a um objeto", "Comprar mais produtos"],
+    correct: 1,
+    explanation: "Reutilizar é aproveitar novamente um objeto."
+  },
+  {
+    q: "Qual é o objetivo da compostagem?",
+    a: ["Produzir plástico", "Queimar resíduos", "Transformar orgânicos em adubo"],
+    correct: 2,
+    explanation: "A compostagem transforma resíduos orgânicos em adubo."
+  },
+  {
+    q: "Onde devemos descartar pilhas usadas?",
+    a: ["Em rios", "Em pontos de coleta específicos", "Na rua"],
+    correct: 1,
+    explanation: "Pilhas precisam de destinação adequada."
+  }
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+function showQuestion() {
+  answered = false;
+  const q = questions[current];
+
+  document.getElementById("question").textContent = q.q;
+  document.getElementById("feedback").textContent = "";
+  document.getElementById("next").disabled = true;
+
+  const area = document.getElementById("answers");
+  area.innerHTML = "";
+
+  q.a.forEach((answer, index) => {
+    const button = document.createElement("button");
+    button.className = "quiz-option";
+    button.textContent = answer;
+
+    button.onclick = () => selectAnswer(index, button);
+    area.appendChild(button);
+  });
+}
+
+function selectAnswer(index, button) {
+  if (answered) return;
+  answered = true;
+
+  const q = questions[current];
+  const options = document.querySelectorAll(".quiz-option");
+
+  options.forEach(option => option.disabled = true);
+
+  if (index === q.correct) {
+    score++;
+    document.getElementById("feedback").textContent =
+      "✓ Correto! " + q.explanation;
+    button.style.borderColor = "#398451";
+  } else {
+    document.getElementById("feedback").textContent =
+      "Não foi dessa vez! " + q.explanation;
+    options[q.correct].style.borderColor = "#398451";
+  }
+
+  document.getElementById("next").disabled = false;
+}
+
+function nextQuestion() {
+  if (!answered) return;
+
+  current++;
+
+  if (current < questions.length) {
+    showQuestion();
+  } else {
+    document.getElementById("question").textContent =
+      "Quiz concluído! 🌱";
+
+    document.getElementById("answers").innerHTML = "";
+
+    document.getElementById("feedback").textContent =
+      "Você acertou " + score + " de " + questions.length +
+      " perguntas. Continue aprendendo!";
+
+    document.getElementById("next").textContent = "Refazer quiz";
+    document.getElementById("next").onclick = restartQuiz;
+    document.getElementById("next").disabled = false;
+  }
+}
+
+function restartQuiz() {
+  current = 0;
+  score = 0;
+
+  document.getElementById("next").textContent =
+    "Próxima pergunta →";
+
+  document.getElementById("next").onclick = nextQuestion;
+
+  showQuestion();
+}
+
+showQuestion();
+</script>
+
+</body>
+      </html>
+      
